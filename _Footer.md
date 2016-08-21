@@ -1,0 +1,1 @@
+(c) Ad5001 2016. This plugin is under the BoxOfDevs Public General License v1.1.1
